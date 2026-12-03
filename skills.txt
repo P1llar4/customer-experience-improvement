@@ -1,0 +1,8 @@
+customer-experience
+customer-satisfaction
+quality-assurance
+service-delivery
+conflict-resolution
+process-improvement
+customer-service
+performance-management
